@@ -45,3 +45,11 @@ export interface RepertoireSummary {
   moveCount: number;
   faceFen?: string;
 }
+
+export interface QuizOpening {
+  id: string;
+  name: string;
+  moves: string[];
+  createdAt: string;
+  updatedAt: string;
+}

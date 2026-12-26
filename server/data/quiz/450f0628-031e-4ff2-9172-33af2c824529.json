@@ -1,0 +1,14 @@
+{
+  "id": "450f0628-031e-4ff2-9172-33af2c824529",
+  "name": "Nimzo-Indian Defense",
+  "moves": [
+    "d4",
+    "Nf6",
+    "c4",
+    "e6",
+    "Nc3",
+    "Bb4"
+  ],
+  "createdAt": "2026-11-30T19:46:10.765Z",
+  "updatedAt": "2026-11-30T19:46:10.765Z"
+}

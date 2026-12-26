@@ -7,8 +7,10 @@ import TabBar from './components/TabBar';
 import RepertoirePanel from './components/RepertoirePanel';
 import CreateDialog from './components/CreateDialog';
 import OpenTabDialog from './components/OpenTabDialog';
+import QuizPage from './components/QuizPage';
 
 export default function App() {
+  const [view, setView] = useState<'repertoires' | 'quiz'>('repertoires');
   const [items, setItems] = useState<RepertoireSummary[]>([]);
   const [loading, setLoading] = useState(true);
   const [showCreate, setShowCreate] = useState(false);
@@ -62,19 +64,44 @@ export default function App() {
 
   return (
     <div className="h-screen flex flex-col bg-gray-900 text-gray-100">
-      <TabBar
-        tabs={tabs.map((t) => ({ tabId: t.tabId, title: t.title }))}
-        activeTabId={activeTabId}
-        onSelect={setActive}
-        onClose={closeTab}
-        onNewTab={() => setShowOpenTab(true)}
-        onDuplicateTab={(tabId) => {
-          const tab = tabs.find((t) => t.tabId === tabId);
-          if (tab) duplicateTab(tab.repertoire);
-        }}
-      />
+      <div className="flex items-center gap-2 px-4 py-2 bg-gray-950 border-b border-gray-800">
+        <span className="font-bold text-sm tracking-wide mr-2">Chop</span>
+        <button
+          onClick={() => setView('repertoires')}
+          className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
+            view === 'repertoires' ? 'bg-indigo-600 text-white' : 'text-gray-400 hover:text-white hover:bg-gray-800'
+          }`}
+        >
+          Repertoires
+        </button>
+        <button
+          onClick={() => setView('quiz')}
+          className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
+            view === 'quiz' ? 'bg-indigo-600 text-white' : 'text-gray-400 hover:text-white hover:bg-gray-800'
+          }`}
+        >
+          Opening Quiz
+        </button>
+      </div>
+
+      {view === 'repertoires' && (
+        <TabBar
+          tabs={tabs.map((t) => ({ tabId: t.tabId, title: t.title }))}
+          activeTabId={activeTabId}
+          onSelect={setActive}
+          onClose={closeTab}
+          onNewTab={() => setShowOpenTab(true)}
+          onDuplicateTab={(tabId) => {
+            const tab = tabs.find((t) => t.tabId === tabId);
+            if (tab) duplicateTab(tab.repertoire);
+          }}
+        />
+      )}
+
       <div className="flex-1 overflow-hidden">
-        {activeTab ? (
+        {view === 'quiz' ? (
+          <QuizPage />
+        ) : activeTab ? (
           <RepertoirePanel
             key={activeTab.tabId}
             repertoire={activeTab.repertoire}
@@ -105,14 +132,14 @@ export default function App() {
         )}
       </div>
 
-      {showCreate && (
+      {view === 'repertoires' && showCreate && (
         <CreateDialog
           onSave={handleCreate}
           onClose={() => setShowCreate(false)}
         />
       )}
 
-      {showOpenTab && (
+      {view === 'repertoires' && showOpenTab && (
         <OpenTabDialog
           items={items}
           onSelect={async (id) => {

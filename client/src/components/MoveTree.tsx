@@ -151,7 +151,7 @@ export default function MoveTree({ root, currentFen, onNavigate, onAddMove, onDe
                   className="text-xs text-gray-500 hover:text-gray-300 w-4 text-center flex-shrink-0"
                   title={isCollapsed ? 'Expand' : 'Collapse'}
                 >
-                  {isCollapsed ? '\u25B6' : '\u25BC'}
+                  {isCollapsed ? '▶' : '▼'}
                 </button>
               )}
               {!hasChildren && <div className="w-4 flex-shrink-0" />}
@@ -173,7 +173,7 @@ export default function MoveTree({ root, currentFen, onNavigate, onAddMove, onDe
                 className="text-xs text-gray-500 hover:text-red-400 ml-auto flex-shrink-0"
                 title="Delete variation"
               >
-                \u2715
+                ✕
               </button>
             </div>
 
@@ -186,7 +186,7 @@ export default function MoveTree({ root, currentFen, onNavigate, onAddMove, onDe
             <div className="flex items-center gap-1 mt-0.5">
               <TagList tags={node.tags || []} nodeFen={node.fen} onTagsSave={onTagsSave} allTags={repertoireTags} />
               {node.comment && (
-                <span className="text-[11px] text-gray-400 italic truncate hidden md:inline max-w-[80px]">\u2014 {node.comment}</span>
+                <span className="text-[11px] text-gray-400 italic truncate hidden md:inline max-w-[720px]">— {node.comment}</span>
               )}
             </div>
           </div>
@@ -295,7 +295,7 @@ function TagList({ tags, nodeFen, onTagsSave, allTags }: { tags: string[]; nodeF
             onClick={() => onTagsSave(nodeFen, tags.filter((t) => t !== tag))}
             className="text-gray-500 hover:text-red-400 leading-none"
           >
-            \u00D7
+            ×
           </button>
         </span>
       ))}

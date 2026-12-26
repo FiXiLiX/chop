@@ -643,6 +643,14 @@ export default function RepertoirePanel({ repertoire, onUpdate, onDuplicate }: P
               >
                 PGN
               </button>
+              <a
+                href={`https://lichess.org/analysis/${currentFen.replace(/ /g, '_')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3 py-1 text-xs bg-gray-700 hover:bg-gray-600 rounded transition-colors"
+              >
+                Open in Lichess
+              </a>
               <button
                 onClick={handleSetFace}
                 className="px-3 py-1 text-xs bg-gray-700 hover:bg-gray-600 rounded transition-colors"

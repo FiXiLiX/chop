@@ -2,6 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import { repertoiresRouter } from './routes/repertoires.js';
 import { analysisRouter } from './routes/analysis.js';
+import { quizRouter } from './routes/quiz.js';
 import { shutdown as shutdownEngine } from './services/analysis.js';
 
 const app = express();
@@ -12,6 +13,7 @@ app.use(express.json({ limit: '10mb' }));
 
 app.use('/api/repertoires', repertoiresRouter);
 app.use('/api/analysis', analysisRouter);
+app.use('/api/quiz', quizRouter);
 
 const server = app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);

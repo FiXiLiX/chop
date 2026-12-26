@@ -1,0 +1,19 @@
+{
+  "id": "0a802480-bd78-4c94-a7eb-5a24275a6901",
+  "name": "Middlegames - Lichess",
+  "color": "white",
+  "eco": "",
+  "createdAt": "2026-12-13T19:13:58.977Z",
+  "updatedAt": "2026-12-13T19:13:58.977Z",
+  "trees": [
+    {
+      "san": "",
+      "uci": "",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": []
+    }
+  ]
+}

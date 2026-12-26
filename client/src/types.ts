@@ -69,3 +69,17 @@ export interface ToastItem {
   message: string;
   variant: ToastVariant;
 }
+
+export interface QuizOpening {
+  id: string;
+  name: string;
+  moves: string[];
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface QuizBulkError {
+  index: number;
+  name?: string;
+  error: string;
+}

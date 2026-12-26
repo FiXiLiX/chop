@@ -1,0 +1,11 @@
+{
+  "id": "45c64a30-c12c-4cc2-be46-9e3677eb87ad",
+  "name": "Queen's Gambit",
+  "moves": [
+    "d4",
+    "d5",
+    "c4"
+  ],
+  "createdAt": "2026-11-30T19:46:10.763Z",
+  "updatedAt": "2026-11-30T19:46:10.763Z"
+}

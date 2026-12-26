@@ -8,10 +8,10 @@ interface Shortcut {
 }
 
 const SHORTCUTS: Shortcut[] = [
-  { keys: ['\u2190'], description: 'Go to parent position' },
-  { keys: ['\u2192'], description: 'Go to first child' },
-  { keys: ['\u2191'], description: 'Previous variation (sibling)' },
-  { keys: ['\u2193'], description: 'Next variation (sibling)' },
+  { keys: ['←'], description: 'Go to parent position' },
+  { keys: ['→'], description: 'Go to first child' },
+  { keys: ['↑'], description: 'Previous variation (sibling)' },
+  { keys: ['↓'], description: 'Next variation (sibling)' },
   { keys: ['Home'], description: 'Jump to root position' },
   { keys: ['End'], description: 'Jump to deepest main line' },
   { keys: ['?'], description: 'Toggle this shortcuts overlay' },
@@ -38,7 +38,7 @@ export default function ShortcutsOverlay({ onClose }: Props) {
             title="Close"
             aria-label="Close shortcuts"
           >
-            {'\u00D7'}
+            ×
           </button>
         </div>
         <ul className="space-y-2 text-sm">

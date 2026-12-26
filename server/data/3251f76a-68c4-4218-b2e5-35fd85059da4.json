@@ -1,0 +1,1257 @@
+{
+  "id": "3251f76a-68c4-4218-b2e5-35fd85059da4",
+  "name": "Morphy Defence",
+  "color": "black",
+  "eco": "",
+  "createdAt": "2026-11-30T19:18:45.576Z",
+  "updatedAt": "2026-12-13T20:20:05.481Z",
+  "trees": [
+    {
+      "san": "",
+      "uci": "",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [
+        {
+          "san": "e4",
+          "uci": "e2e4",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "comment": "",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "e5",
+              "uci": "e7e5",
+              "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "Nf3",
+                  "uci": "g1f3",
+                  "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+                  "comment": "",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Nc6",
+                      "uci": "b8c6",
+                      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+                      "comment": "",
+                      "arrows": [
+                        {
+                          "from": "f1",
+                          "to": "b5",
+                          "color": "#22c55e"
+                        }
+                      ],
+                      "tags": [],
+                      "moves": [
+                        {
+                          "san": "Bb5",
+                          "uci": "f1b5",
+                          "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+                          "comment": "",
+                          "arrows": [
+                            {
+                              "from": "a7",
+                              "to": "a6",
+                              "color": "#fbbf24"
+                            }
+                          ],
+                          "tags": [],
+                          "moves": [
+                            {
+                              "san": "a6",
+                              "uci": "a7a6",
+                              "fen": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
+                              "comment": "Morphy defence",
+                              "arrows": [
+                                {
+                                  "from": "b5",
+                                  "to": "c6",
+                                  "color": "#3b82f6"
+                                },
+                                {
+                                  "from": "b5",
+                                  "to": "a4",
+                                  "color": "#3b82f6"
+                                }
+                              ],
+                              "tags": [],
+                              "moves": [
+                                {
+                                  "san": "Ba4",
+                                  "uci": "b5a4",
+                                  "fen": "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
+                                  "comment": "White chooses to keep their bishop. They keep the pressure on Black's knight, and indirectly on the e5 pawn that it defends.",
+                                  "arrows": [],
+                                  "tags": [],
+                                  "moves": [
+                                    {
+                                      "san": "Nf6",
+                                      "uci": "g8f6",
+                                      "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+                                      "comment": "Nf6 develops a knight and threatens White's e-pawn. White can defend it directly, or focus on development knowing that, in the long term, the pawn is not really at risk: the main line is to leave it hanging and castle,",
+                                      "arrows": [],
+                                      "tags": [],
+                                      "moves": [
+                                        {
+                                          "san": "O-O",
+                                          "uci": "e1g1",
+                                          "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 3 5",
+                                          "comment": "Few options: Be7 is best, Bd5 is interesting",
+                                          "arrows": [
+                                            {
+                                              "from": "f8",
+                                              "to": "e7",
+                                              "color": "#22c55e"
+                                            },
+                                            {
+                                              "from": "f8",
+                                              "to": "c5",
+                                              "color": "#22c55e"
+                                            },
+                                            {
+                                              "from": "b7",
+                                              "to": "b5",
+                                              "color": "#3b82f6"
+                                            }
+                                          ],
+                                          "tags": [],
+                                          "moves": [
+                                            {
+                                              "san": "Be7",
+                                              "uci": "f8e7",
+                                              "fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 4 6",
+                                              "comment": "Main Line: White will try to protect e4 with either Re1 (Main Line) or d3: Same solution: either b5 or d6",
+                                              "arrows": [
+                                                {
+                                                  "from": "f1",
+                                                  "to": "e1",
+                                                  "color": "#22c55e"
+                                                },
+                                                {
+                                                  "from": "d2",
+                                                  "to": "d3",
+                                                  "color": "#22c55e"
+                                                }
+                                              ],
+                                              "tags": [],
+                                              "moves": [
+                                                {
+                                                  "san": "Re1",
+                                                  "uci": "f1e1",
+                                                  "fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 b kq - 5 6",
+                                                  "comment": "",
+                                                  "arrows": [
+                                                    {
+                                                      "from": "b7",
+                                                      "to": "b5",
+                                                      "color": "#22c55e"
+                                                    },
+                                                    {
+                                                      "from": "d7",
+                                                      "to": "d6",
+                                                      "color": "#22c55e"
+                                                    }
+                                                  ],
+                                                  "tags": [],
+                                                  "moves": [
+                                                    {
+                                                      "san": "b5",
+                                                      "uci": "b7b5",
+                                                      "fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 w kq - 0 7",
+                                                      "comment": "",
+                                                      "arrows": [
+                                                        {
+                                                          "from": "a4",
+                                                          "to": "b3",
+                                                          "color": "#22c55e"
+                                                        }
+                                                      ],
+                                                      "tags": [],
+                                                      "moves": [
+                                                        {
+                                                          "san": "Bb3",
+                                                          "uci": "a4b3",
+                                                          "fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 b kq - 1 7",
+                                                          "comment": "Multiple ways to proceed here: 1. d6 is main line 2. O-O is fine as e5 is not threatened 3. Trajkovski counteratack with Bb7 to open attack on e4",
+                                                          "arrows": [
+                                                            {
+                                                              "from": "e8",
+                                                              "to": "g8",
+                                                              "color": "#22c55e"
+                                                            },
+                                                            {
+                                                              "from": "h8",
+                                                              "to": "f8",
+                                                              "color": "#22c55e"
+                                                            },
+                                                            {
+                                                              "from": "d7",
+                                                              "to": "d6",
+                                                              "color": "#22c55e"
+                                                            },
+                                                            {
+                                                              "from": "c8",
+                                                              "to": "b7",
+                                                              "color": "#22c55e"
+                                                            }
+                                                          ],
+                                                          "tags": [],
+                                                          "moves": [],
+                                                          "analysis": {
+                                                            "depth": 16,
+                                                            "score": -41,
+                                                            "bestMove": "e8g8",
+                                                            "pv": [
+                                                              "c2c3",
+                                                              "c6a5",
+                                                              "b3c2",
+                                                              "d7d5",
+                                                              "d2d4",
+                                                              "e5d4",
+                                                              "e4e5",
+                                                              "f6e4",
+                                                              "f3d4",
+                                                              "c7c5",
+                                                              "d4e2",
+                                                              "c8b7",
+                                                              "b1d2"
+                                                            ],
+                                                            "timestamp": "2026-11-30T21:49:33.263Z"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "analysis": {
+                                                        "depth": 16,
+                                                        "score": 41,
+                                                        "bestMove": "a4b3",
+                                                        "pv": [
+                                                          "e8g8",
+                                                          "c2c3",
+                                                          "c6a5",
+                                                          "b3c2",
+                                                          "d7d5",
+                                                          "e4d5",
+                                                          "e5e4",
+                                                          "c2e4",
+                                                          "f6e4",
+                                                          "e1e4",
+                                                          "c8b7",
+                                                          "d2d3",
+                                                          "b7d5",
+                                                          "e4e1",
+                                                          "f8e8",
+                                                          "b1d2"
+                                                        ],
+                                                        "timestamp": "2026-11-30T21:49:26.877Z"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "analysis": {
+                                                    "depth": 16,
+                                                    "score": -51,
+                                                    "bestMove": "b7b5",
+                                                    "pv": [
+                                                      "a4b3",
+                                                      "e8g8",
+                                                      "c2c3",
+                                                      "c6a5",
+                                                      "b3c2",
+                                                      "d7d5",
+                                                      "e4d5",
+                                                      "e5e4",
+                                                      "c2e4",
+                                                      "f6e4",
+                                                      "e1e4",
+                                                      "c8b7",
+                                                      "d2d4",
+                                                      "f8e8",
+                                                      "b2b3",
+                                                      "d8d5",
+                                                      "e4e5",
+                                                      "d5d7",
+                                                      "c1a3"
+                                                    ],
+                                                    "timestamp": "2026-11-30T21:39:25.496Z"
+                                                  }
+                                                },
+                                                {
+                                                  "san": "d3",
+                                                  "uci": "d2d3",
+                                                  "fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/3P1N2/PPP2PPP/RNBQ1RK1 b kq - 0 6",
+                                                  "comment": "",
+                                                  "arrows": [
+                                                    {
+                                                      "from": "b7",
+                                                      "to": "b5",
+                                                      "color": "#22c55e"
+                                                    },
+                                                    {
+                                                      "from": "d7",
+                                                      "to": "d6",
+                                                      "color": "#22c55e"
+                                                    }
+                                                  ],
+                                                  "tags": [],
+                                                  "moves": [
+                                                    {
+                                                      "san": "b5",
+                                                      "uci": "b7b5",
+                                                      "fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/B3P3/3P1N2/PPP2PPP/RNBQ1RK1 w kq - 0 7",
+                                                      "comment": "",
+                                                      "arrows": [],
+                                                      "tags": [],
+                                                      "moves": []
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "analysis": {
+                                                "depth": 16,
+                                                "score": 39,
+                                                "bestMove": "f1e1",
+                                                "pv": [
+                                                  "b7b5",
+                                                  "a4b3",
+                                                  "e8g8",
+                                                  "c2c3",
+                                                  "d7d5",
+                                                  "e4d5",
+                                                  "f6d5",
+                                                  "f3e5",
+                                                  "c6e5",
+                                                  "e1e5",
+                                                  "c8b7",
+                                                  "d2d4",
+                                                  "a6a5",
+                                                  "e5e1"
+                                                ],
+                                                "timestamp": "2026-11-30T21:34:08.909Z"
+                                              }
+                                            },
+                                            {
+                                              "san": "Bc5",
+                                              "uci": "f8c5",
+                                              "fen": "r1bqk2r/1ppp1ppp/p1n2n2/2b1p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 4 6",
+                                              "comment": "Neo-Archangelsk variation",
+                                              "arrows": [],
+                                              "tags": [],
+                                              "moves": [],
+                                              "analysis": {
+                                                "depth": 16,
+                                                "score": 53,
+                                                "bestMove": "c2c3",
+                                                "pv": [
+                                                  "b7b5",
+                                                  "a4c2",
+                                                  "d7d6",
+                                                  "d2d4",
+                                                  "c5b6",
+                                                  "a2a4",
+                                                  "c8g4",
+                                                  "d4d5",
+                                                  "c6e7",
+                                                  "a4b5",
+                                                  "a6b5",
+                                                  "a1a8",
+                                                  "d8a8",
+                                                  "b1a3",
+                                                  "g4d7",
+                                                  "d1e2",
+                                                  "e8g8",
+                                                  "a3b5",
+                                                  "a8a6",
+                                                  "c3c4",
+                                                  "d7b5",
+                                                  "c4b5"
+                                                ],
+                                                "timestamp": "2026-11-30T21:34:22.799Z"
+                                              }
+                                            }
+                                          ],
+                                          "analysis": {
+                                            "depth": 16,
+                                            "score": -38,
+                                            "bestMove": "f8e7",
+                                            "pv": [
+                                              "f1e1",
+                                              "b7b5",
+                                              "a4b3",
+                                              "e8g8",
+                                              "c2c3",
+                                              "c6a5",
+                                              "b3c2",
+                                              "d7d5",
+                                              "d2d4",
+                                              "d5e4",
+                                              "f3e5",
+                                              "c7c5",
+                                              "b1d2",
+                                              "c5d4",
+                                              "d2e4",
+                                              "d4c3",
+                                              "d1e2",
+                                              "c8b7",
+                                              "e4f6",
+                                              "e7f6"
+                                            ],
+                                            "timestamp": "2026-11-30T21:18:50.011Z"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "analysis": {
+                                    "depth": 16,
+                                    "score": -37,
+                                    "bestMove": "g8f6",
+                                    "pv": [
+                                      "e1g1",
+                                      "f6e4",
+                                      "d2d4",
+                                      "b7b5",
+                                      "a4b3",
+                                      "d7d5",
+                                      "d4e5",
+                                      "c8e6",
+                                      "b1d2",
+                                      "e4c5",
+                                      "c2c3",
+                                      "f8e7",
+                                      "b3c2",
+                                      "d5d4",
+                                      "d2b3",
+                                      "d4c3",
+                                      "b3c5",
+                                      "e7c5"
+                                    ],
+                                    "timestamp": "2026-11-30T20:29:06.235Z"
+                                  }
+                                },
+                                {
+                                  "san": "Bxc6",
+                                  "uci": "b5c6",
+                                  "fen": "r1bqkbnr/1ppp1ppp/p1B5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+                                  "comment": "Exchange variation, take with d pawn, as b pawn taking is positional mistake",
+                                  "arrows": [],
+                                  "tags": [],
+                                  "moves": [
+                                    {
+                                      "san": "dxc6",
+                                      "uci": "d7c6",
+                                      "fen": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 5",
+                                      "comment": "",
+                                      "arrows": [
+                                        {
+                                          "from": "e1",
+                                          "to": "g1",
+                                          "color": "#fbbf24"
+                                        },
+                                        {
+                                          "from": "h1",
+                                          "to": "f1",
+                                          "color": "#fbbf24"
+                                        },
+                                        {
+                                          "from": "d2",
+                                          "to": "d4",
+                                          "color": "#fbbf24"
+                                        },
+                                        {
+                                          "from": "b1",
+                                          "to": "c3",
+                                          "color": "#fbbf24"
+                                        }
+                                      ],
+                                      "tags": [],
+                                      "moves": [
+                                        {
+                                          "san": "O-O",
+                                          "uci": "e1g1",
+                                          "fen": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 1 5",
+                                          "comment": "Pining knight in this position is best move, to stop attack on e5",
+                                          "arrows": [
+                                            {
+                                              "from": "c8",
+                                              "to": "g4",
+                                              "color": "#22c55e"
+                                            }
+                                          ],
+                                          "tags": [],
+                                          "moves": [
+                                            {
+                                              "san": "Bg4",
+                                              "uci": "c8g4",
+                                              "fen": "r2qkbnr/1pp2ppp/p1p5/4p3/4P1b1/5N2/PPPP1PPP/RNBQ1RK1 w kq - 2 6",
+                                              "comment": "Allows sacrificing bishop h3 h5, hxh4 hxg4 opens up attack for queen after knight on f3 moves",
+                                              "arrows": [],
+                                              "tags": [],
+                                              "moves": [
+                                                {
+                                                  "san": "h3",
+                                                  "uci": "h2h3",
+                                                  "fen": "r2qkbnr/1pp2ppp/p1p5/4p3/4P1b1/5N1P/PPPP1PP1/RNBQ1RK1 b kq - 0 6",
+                                                  "comment": "",
+                                                  "arrows": [],
+                                                  "tags": [],
+                                                  "moves": [
+                                                    {
+                                                      "san": "h5",
+                                                      "uci": "h7h5",
+                                                      "fen": "r2qkbnr/1pp2pp1/p1p5/4p2p/4P1b1/5N1P/PPPP1PP1/RNBQ1RK1 w kq - 0 7",
+                                                      "comment": "Ruy Lopez, Exchange Variation, Alapin Gambit No one is taking bishop here, but if it happens, bishop on c5 can be useful if rook moves from f1",
+                                                      "arrows": [
+                                                        {
+                                                          "from": "f8",
+                                                          "to": "c5",
+                                                          "color": "#3b82f6"
+                                                        },
+                                                        {
+                                                          "from": "f1",
+                                                          "to": "e1",
+                                                          "color": "#3b82f6"
+                                                        },
+                                                        {
+                                                          "from": "h3",
+                                                          "to": "g4",
+                                                          "color": "#3b82f6"
+                                                        },
+                                                        {
+                                                          "from": "h5",
+                                                          "to": "g4",
+                                                          "color": "#3b82f6"
+                                                        }
+                                                      ],
+                                                      "tags": [],
+                                                      "moves": [],
+                                                      "analysis": {
+                                                        "depth": 18,
+                                                        "score": 9,
+                                                        "bestMove": "d2d3",
+                                                        "pv": [
+                                                          "d8f6",
+                                                          "b1d2",
+                                                          "g8e7",
+                                                          "f1e1",
+                                                          "e7g6",
+                                                          "d3d4",
+                                                          "g6f4",
+                                                          "d4e5",
+                                                          "f6g6",
+                                                          "f3h4",
+                                                          "g4d1",
+                                                          "h4g6",
+                                                          "f4g6",
+                                                          "e1d1",
+                                                          "e8c8",
+                                                          "e5e6",
+                                                          "f7f6",
+                                                          "d1e1",
+                                                          "d8e8",
+                                                          "d2b3",
+                                                          "e8e6",
+                                                          "b3d4",
+                                                          "e6e8",
+                                                          "c1d2"
+                                                        ],
+                                                        "timestamp": "2026-11-30T19:51:25.041Z"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "analysis": {
+                                                    "depth": 16,
+                                                    "score": 9,
+                                                    "bestMove": "h7h5",
+                                                    "pv": [
+                                                      "d2d3",
+                                                      "d8f6",
+                                                      "c1e3",
+                                                      "g4f3",
+                                                      "d1f3",
+                                                      "f6f3",
+                                                      "g2f3",
+                                                      "f8d6",
+                                                      "a2a4",
+                                                      "g8e7",
+                                                      "b1d2",
+                                                      "f7f6",
+                                                      "d2c4",
+                                                      "e7g6",
+                                                      "g1g2",
+                                                      "e8c8",
+                                                      "f1g1",
+                                                      "g6h4",
+                                                      "g2g3"
+                                                    ],
+                                                    "timestamp": "2026-12-13T20:19:57.895Z"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "analysis": {
+                                            "depth": 16,
+                                            "score": 8,
+                                            "bestMove": "c8g4",
+                                            "pv": [
+                                              "h2h3",
+                                              "h7h5",
+                                              "d2d3",
+                                              "d8f6",
+                                              "c1e3",
+                                              "g4f3",
+                                              "d1f3",
+                                              "f6f3",
+                                              "g2f3",
+                                              "f8d6",
+                                              "g1g2"
+                                            ],
+                                            "timestamp": "2026-11-30T20:28:59.980Z"
+                                          }
+                                        },
+                                        {
+                                          "san": "d4",
+                                          "uci": "d2d4",
+                                          "fen": "r1bqkbnr/1pp2ppp/p1p5/4p3/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5",
+                                          "comment": "Need to take, cannot allow d5",
+                                          "arrows": [
+                                            {
+                                              "from": "e5",
+                                              "to": "d4",
+                                              "color": "#22c55e"
+                                            }
+                                          ],
+                                          "tags": [],
+                                          "moves": [
+                                            {
+                                              "san": "exd4",
+                                              "uci": "e5d4",
+                                              "fen": "r1bqkbnr/1pp2ppp/p1p5/8/3pP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 6",
+                                              "comment": "Two options, better for white to take with queen first",
+                                              "arrows": [
+                                                {
+                                                  "from": "f3",
+                                                  "to": "d4",
+                                                  "color": "#ef4444"
+                                                },
+                                                {
+                                                  "from": "d1",
+                                                  "to": "d4",
+                                                  "color": "#ef4444"
+                                                }
+                                              ],
+                                              "tags": [],
+                                              "moves": [
+                                                {
+                                                  "san": "Qxd4",
+                                                  "uci": "d1d4",
+                                                  "fen": "r1bqkbnr/1pp2ppp/p1p5/8/3QP3/5N2/PPP2PPP/RNB1K2R b KQkq - 0 6",
+                                                  "comment": "",
+                                                  "arrows": [],
+                                                  "tags": [],
+                                                  "moves": [
+                                                    {
+                                                      "san": "Qxd4",
+                                                      "uci": "d8d4",
+                                                      "fen": "r1b1kbnr/1pp2ppp/p1p5/8/3qP3/5N2/PPP2PPP/RNB1K2R w KQkq - 0 7",
+                                                      "comment": "",
+                                                      "arrows": [],
+                                                      "tags": [],
+                                                      "moves": [
+                                                        {
+                                                          "san": "Nxd4",
+                                                          "uci": "f3d4",
+                                                          "fen": "r1b1kbnr/1pp2ppp/p1p5/8/3NP3/8/PPP2PPP/RNB1K2R b KQkq - 0 7",
+                                                          "comment": "",
+                                                          "arrows": [],
+                                                          "tags": [],
+                                                          "moves": [
+                                                            {
+                                                              "san": "Bd7",
+                                                              "uci": "c8d7",
+                                                              "fen": "r3kbnr/1ppb1ppp/p1p5/8/3NP3/8/PPP2PPP/RNB1K2R w KQkq - 1 8",
+                                                              "comment": "",
+                                                              "arrows": [],
+                                                              "tags": [],
+                                                              "moves": [
+                                                                {
+                                                                  "san": "f3",
+                                                                  "uci": "f2f3",
+                                                                  "fen": "r3kbnr/1ppb1ppp/p1p5/8/3NP3/5P2/PPP3PP/RNB1K2R b KQkq - 0 8",
+                                                                  "comment": "",
+                                                                  "arrows": [],
+                                                                  "tags": [],
+                                                                  "moves": [
+                                                                    {
+                                                                      "san": "O-O-O",
+                                                                      "uci": "e8c8",
+                                                                      "fen": "2kr1bnr/1ppb1ppp/p1p5/8/3NP3/5P2/PPP3PP/RNB1K2R w KQ - 1 9",
+                                                                      "comment": "This should be draw with optimal play",
+                                                                      "arrows": [],
+                                                                      "tags": [],
+                                                                      "moves": [],
+                                                                      "analysis": {
+                                                                        "depth": 18,
+                                                                        "score": -19,
+                                                                        "bestMove": "b1c3",
+                                                                        "pv": [
+                                                                          "g8e7",
+                                                                          "c1d2",
+                                                                          "c6c5",
+                                                                          "d4e2",
+                                                                          "b7b5",
+                                                                          "a2a3",
+                                                                          "f7f5",
+                                                                          "e2g3",
+                                                                          "g7g6",
+                                                                          "h2h4",
+                                                                          "h8g8",
+                                                                          "d2g5",
+                                                                          "d8e8",
+                                                                          "e1c1",
+                                                                          "b5b4"
+                                                                        ],
+                                                                        "timestamp": "2026-11-30T19:59:25.183Z"
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ],
+                                                              "analysis": {
+                                                                "depth": 18,
+                                                                "score": -20,
+                                                                "bestMove": "b1c3",
+                                                                "pv": [
+                                                                  "e8c8",
+                                                                  "f2f3",
+                                                                  "d8e8",
+                                                                  "c1d2",
+                                                                  "h7h5",
+                                                                  "d4e2",
+                                                                  "h5h4",
+                                                                  "e1c1",
+                                                                  "f8d6",
+                                                                  "g2g4",
+                                                                  "h4g3",
+                                                                  "h2g3",
+                                                                  "g8e7",
+                                                                  "h1h8",
+                                                                  "e8h8"
+                                                                ],
+                                                                "timestamp": "2026-11-30T19:58:35.835Z"
+                                                              }
+                                                            }
+                                                          ],
+                                                          "analysis": {
+                                                            "depth": 18,
+                                                            "score": 23,
+                                                            "bestMove": "c8d7",
+                                                            "pv": [
+                                                              "f2f3",
+                                                              "e8c8",
+                                                              "b1c3",
+                                                              "d8e8",
+                                                              "c1d2",
+                                                              "h7h5",
+                                                              "h2h4",
+                                                              "f7f5",
+                                                              "e1c1",
+                                                              "f5e4",
+                                                              "c3e4",
+                                                              "g8f6",
+                                                              "e4g3",
+                                                              "g7g6",
+                                                              "d4e2",
+                                                              "f8d6",
+                                                              "e2f4"
+                                                            ],
+                                                            "timestamp": "2026-11-30T19:58:26.831Z"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "analysis": {
+                                                        "depth": 18,
+                                                        "score": -25,
+                                                        "bestMove": "f3d4",
+                                                        "pv": [
+                                                          "c8d7",
+                                                          "b1c3",
+                                                          "e8c8",
+                                                          "f2f3",
+                                                          "d8e8",
+                                                          "c1d2",
+                                                          "g8e7",
+                                                          "d4e2",
+                                                          "b7b5",
+                                                          "h2h4",
+                                                          "f7f5",
+                                                          "e2g3",
+                                                          "c6c5",
+                                                          "e1f2",
+                                                          "g7g6",
+                                                          "c3e2",
+                                                          "e7c6",
+                                                          "e4f5",
+                                                          "d7f5",
+                                                          "g3f5",
+                                                          "g6f5",
+                                                          "d2c3"
+                                                        ],
+                                                        "timestamp": "2026-11-30T19:58:22.002Z"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "analysis": {
+                                                    "depth": 16,
+                                                    "score": 38,
+                                                    "bestMove": "d8d4",
+                                                    "pv": [
+                                                      "f3d4",
+                                                      "c8d7",
+                                                      "c1f4",
+                                                      "e8c8",
+                                                      "b1c3",
+                                                      "d8e8",
+                                                      "e1c1",
+                                                      "f8b4",
+                                                      "h1e1",
+                                                      "b4c3",
+                                                      "b2c3",
+                                                      "g8f6",
+                                                      "f2f3",
+                                                      "c6c5",
+                                                      "d4b3",
+                                                      "b7b6",
+                                                      "c1b2"
+                                                    ],
+                                                    "timestamp": "2026-12-13T20:20:05.478Z"
+                                                  }
+                                                }
+                                              ],
+                                              "analysis": {
+                                                "depth": 18,
+                                                "score": -25,
+                                                "bestMove": "d1d4",
+                                                "pv": [
+                                                  "d8d4",
+                                                  "f3d4",
+                                                  "c8d7",
+                                                  "b1c3",
+                                                  "e8c8",
+                                                  "f2f3",
+                                                  "d8e8",
+                                                  "c1d2",
+                                                  "f8d6",
+                                                  "e1c1",
+                                                  "h7h5",
+                                                  "c3e2",
+                                                  "g8e7"
+                                                ],
+                                                "timestamp": "2026-11-30T19:57:48.224Z"
+                                              }
+                                            }
+                                          ],
+                                          "analysis": {
+                                            "depth": 16,
+                                            "score": 19,
+                                            "bestMove": "e5d4",
+                                            "pv": [
+                                              "d1d4",
+                                              "d8d4",
+                                              "f3d4",
+                                              "c8d7",
+                                              "b1c3",
+                                              "e8c8",
+                                              "f2f3",
+                                              "d8e8",
+                                              "c1d2",
+                                              "f8d6",
+                                              "d4e2",
+                                              "g8e7",
+                                              "h2h4",
+                                              "f7f5",
+                                              "e1c1"
+                                            ],
+                                            "timestamp": "2026-12-13T20:20:02.640Z"
+                                          }
+                                        },
+                                        {
+                                          "san": "Nc3",
+                                          "uci": "b1c3",
+                                          "fen": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 1 5",
+                                          "comment": "Push f6, as Qd6 can lead to some nasty moves after d4 exd4, Nxd4 c5, Nd5!",
+                                          "arrows": [
+                                            {
+                                              "from": "f7",
+                                              "to": "f6",
+                                              "color": "#22c55e"
+                                            }
+                                          ],
+                                          "tags": [],
+                                          "moves": [
+                                            {
+                                              "san": "f6",
+                                              "uci": "f7f6",
+                                              "fen": "r1bqkbnr/1pp3pp/p1p2p2/4p3/4P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 6",
+                                              "comment": "",
+                                              "arrows": [],
+                                              "tags": [],
+                                              "moves": [
+                                                {
+                                                  "san": "d4",
+                                                  "uci": "d2d4",
+                                                  "fen": "r1bqkbnr/1pp3pp/p1p2p2/4p3/3PP3/2N2N2/PPP2PPP/R1BQK2R b KQkq - 0 6",
+                                                  "comment": "",
+                                                  "arrows": [],
+                                                  "tags": [],
+                                                  "moves": [
+                                                    {
+                                                      "san": "exd4",
+                                                      "uci": "e5d4",
+                                                      "fen": "r1bqkbnr/1pp3pp/p1p2p2/8/3pP3/2N2N2/PPP2PPP/R1BQK2R w KQkq - 0 7",
+                                                      "comment": "If knight takes, move him away with c5, if queen: takes and takes and develop bishop to either d7 or e6",
+                                                      "arrows": [],
+                                                      "tags": [],
+                                                      "moves": [],
+                                                      "analysis": {
+                                                        "depth": 18,
+                                                        "score": -3,
+                                                        "bestMove": "d1d4",
+                                                        "pv": [
+                                                          "d8d4",
+                                                          "f3d4",
+                                                          "c8d7",
+                                                          "h2h4",
+                                                          "e8c8",
+                                                          "f2f3",
+                                                          "c6c5",
+                                                          "d4e2",
+                                                          "f6f5",
+                                                          "c1g5",
+                                                          "d8e8",
+                                                          "e4f5",
+                                                          "d7f5",
+                                                          "e1c1",
+                                                          "h7h6",
+                                                          "g5f4",
+                                                          "f5d7"
+                                                        ],
+                                                        "timestamp": "2026-11-30T20:09:40.794Z"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "analysis": {
+                                                    "depth": 18,
+                                                    "score": 19,
+                                                    "bestMove": "e5d4",
+                                                    "pv": [
+                                                      "f3d4",
+                                                      "c6c5",
+                                                      "d4e2",
+                                                      "d8d1",
+                                                      "c3d1",
+                                                      "c8e6",
+                                                      "b2b3",
+                                                      "e8c8",
+                                                      "d1e3",
+                                                      "g8e7",
+                                                      "c1b2",
+                                                      "e7c6",
+                                                      "h2h4",
+                                                      "h7h5",
+                                                      "f2f3",
+                                                      "c5c4",
+                                                      "e2f4",
+                                                      "e6f7",
+                                                      "e3c4",
+                                                      "f7c4",
+                                                      "b3c4",
+                                                      "f8b4",
+                                                      "c2c3",
+                                                      "b4d6",
+                                                      "f4d3",
+                                                      "c6e5",
+                                                      "d3e5"
+                                                    ],
+                                                    "timestamp": "2026-11-30T20:07:47.927Z"
+                                                  }
+                                                }
+                                              ],
+                                              "analysis": {
+                                                "depth": 18,
+                                                "score": 0,
+                                                "bestMove": "d2d4",
+                                                "pv": [
+                                                  "e5d4",
+                                                  "d1d4",
+                                                  "d8d4",
+                                                  "f3d4",
+                                                  "c8d7",
+                                                  "h2h4",
+                                                  "e8c8",
+                                                  "f2f3",
+                                                  "d8e8",
+                                                  "e1f2",
+                                                  "g8e7",
+                                                  "h4h5",
+                                                  "f6f5",
+                                                  "c1d2",
+                                                  "c6c5",
+                                                  "d4f5",
+                                                  "e7f5",
+                                                  "e4f5",
+                                                  "d7f5",
+                                                  "a1e1",
+                                                  "f8d6"
+                                                ],
+                                                "timestamp": "2026-11-30T20:07:38.451Z"
+                                              }
+                                            }
+                                          ],
+                                          "analysis": {
+                                            "depth": 16,
+                                            "score": 18,
+                                            "bestMove": "f7f6",
+                                            "pv": [
+                                              "d2d4",
+                                              "e5d4",
+                                              "d1d4",
+                                              "d8d4",
+                                              "f3d4",
+                                              "c8d7",
+                                              "h2h4",
+                                              "e8c8",
+                                              "f2f3",
+                                              "g8e7",
+                                              "h4h5",
+                                              "c6c5",
+                                              "d4e2",
+                                              "e7c6",
+                                              "c1d2",
+                                              "f8d6",
+                                              "e1c1"
+                                            ],
+                                            "timestamp": "2026-11-30T20:56:54.807Z"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "analysis": {
+                                    "depth": 16,
+                                    "score": -11,
+                                    "bestMove": "d7c6",
+                                    "pv": [
+                                      "e1g1",
+                                      "d8f6",
+                                      "d2d4",
+                                      "e5d4",
+                                      "c1g5",
+                                      "f6d6",
+                                      "f3d4",
+                                      "f8e7",
+                                      "g5e7",
+                                      "g8e7",
+                                      "b1a3",
+                                      "d6g6",
+                                      "d1d3",
+                                      "c8g4",
+                                      "a3c4"
+                                    ],
+                                    "timestamp": "2026-11-30T20:29:09.159Z"
+                                  }
+                                }
+                              ],
+                              "analysis": {
+                                "depth": 16,
+                                "score": 48,
+                                "bestMove": "b5a4",
+                                "pv": [
+                                  "g8f6",
+                                  "e1g1",
+                                  "f8e7",
+                                  "f1e1",
+                                  "b7b5",
+                                  "a4b3",
+                                  "d7d6",
+                                  "c2c3",
+                                  "e8g8",
+                                  "h2h3",
+                                  "c6a5",
+                                  "b3c2",
+                                  "c7c5",
+                                  "d2d4",
+                                  "d8c7"
+                                ],
+                                "timestamp": "2026-12-13T20:19:34.865Z"
+                              }
+                            }
+                          ],
+                          "analysis": {
+                            "depth": 18,
+                            "score": -30,
+                            "bestMove": "g8f6",
+                            "pv": [
+                              "e1g1",
+                              "f6e4",
+                              "f1e1",
+                              "e4d6",
+                              "f3e5",
+                              "f8e7",
+                              "b5f1",
+                              "c6e5",
+                              "e1e5",
+                              "e8g8",
+                              "d2d4",
+                              "e7f6",
+                              "e5e1",
+                              "f8e8",
+                              "b1c3",
+                              "e8e1",
+                              "d1e1",
+                              "f6d4",
+                              "c3d5"
+                            ],
+                            "timestamp": "2026-11-30T19:39:34.401Z"
+                          }
+                        }
+                      ],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 35,
+                        "bestMove": "f1b5",
+                        "pv": [
+                          "a7a6",
+                          "b5a4",
+                          "g8f6",
+                          "e1g1",
+                          "f8e7",
+                          "d2d3",
+                          "b7b5",
+                          "a4b3",
+                          "e8g8",
+                          "b1c3",
+                          "c8b7",
+                          "c1d2",
+                          "c6d4",
+                          "f3d4",
+                          "e5d4",
+                          "c3e2",
+                          "d7d5"
+                        ],
+                        "timestamp": "2026-11-30T20:56:59.069Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 18,
+                    "score": -40,
+                    "bestMove": "b8c6",
+                    "pv": [
+                      "f1b5",
+                      "a7a6",
+                      "b5a4",
+                      "g8f6",
+                      "e1g1",
+                      "b7b5",
+                      "a4b3",
+                      "c8b7",
+                      "f1e1",
+                      "f8c5",
+                      "c2c3",
+                      "c5b6",
+                      "d2d4",
+                      "d7d6",
+                      "c1e3",
+                      "e8g8",
+                      "b1d2",
+                      "h7h6",
+                      "h2h3",
+                      "f8e8",
+                      "d4d5",
+                      "c6e7",
+                      "e3b6",
+                      "c7b6",
+                      "a2a4",
+                      "b5a4",
+                      "b3a4",
+                      "b6b5"
+                    ],
+                    "timestamp": "2026-11-30T19:19:04.315Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 18,
+                "score": 40,
+                "bestMove": "g1f3",
+                "pv": [
+                  "g8f6",
+                  "d2d4",
+                  "f6e4",
+                  "f1d3",
+                  "d7d5",
+                  "f3e5",
+                  "b8d7",
+                  "e5d7",
+                  "c8d7",
+                  "e1g1",
+                  "f8e7",
+                  "c2c4",
+                  "d7e6",
+                  "f1e1",
+                  "e4f6",
+                  "c4c5",
+                  "c7c6",
+                  "b1c3",
+                  "b7b6",
+                  "c3a4"
+                ],
+                "timestamp": "2026-11-30T19:18:57.629Z"
+              }
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "depth": 18,
+        "score": 46,
+        "bestMove": "e2e4",
+        "pv": [
+          "e7e6",
+          "d2d4",
+          "d7d5",
+          "b1c3",
+          "g8f6",
+          "e4e5",
+          "f6d7",
+          "f2f4",
+          "c7c5",
+          "g1f3",
+          "b8c6",
+          "c1e3",
+          "a7a6",
+          "d1d2",
+          "b7b5",
+          "c3e2",
+          "d7b6",
+          "e2g3",
+          "b6c4",
+          "f1c4",
+          "d5c4",
+          "c2c3"
+        ],
+        "timestamp": "2026-11-30T19:18:48.379Z"
+      },
+      "name": "Base Ideas"
+    }
+  ]
+}

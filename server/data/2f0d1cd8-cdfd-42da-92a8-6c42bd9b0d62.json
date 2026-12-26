@@ -1,0 +1,1383 @@
+{
+  "id": "2f0d1cd8-cdfd-42da-92a8-6c42bd9b0d62",
+  "name": "Endgames - Lichess",
+  "color": "white",
+  "eco": "",
+  "createdAt": "2026-12-13T18:03:45.780Z",
+  "updatedAt": "2026-12-16T21:17:11.675Z",
+  "trees": [
+    {
+      "san": "",
+      "uci": "",
+      "fen": "6r1/pp1k4/2pbp2q/8/3PQ2P/8/PPP2P2/4RR1K b - - 0 1",
+      "comment": "Black to play",
+      "arrows": [],
+      "tags": [],
+      "moves": [],
+      "name": "Position 2",
+      "analysis": {
+        "depth": 16,
+        "score": 271,
+        "bestMove": "d6f4",
+        "pv": [
+          "e4e6",
+          "h6e6",
+          "e1e6",
+          "d7e6",
+          "f1e1",
+          "e6d6",
+          "e1e4",
+          "f4c1",
+          "b2b3",
+          "d6d5",
+          "f2f3",
+          "g8g3",
+          "c2c4",
+          "d5d6",
+          "e4g4",
+          "g3f3",
+          "g4g7",
+          "c1e3",
+          "c4c5",
+          "d6e6",
+          "g7b7",
+          "a7a5",
+          "h1g2"
+        ],
+        "timestamp": "2026-12-13T18:31:35.943Z"
+      }
+    },
+    {
+      "san": "",
+      "uci": "",
+      "fen": "6r1/pp1k4/2pbp2q/8/3PQ2P/8/PPP2P2/4RR1K b - - 0 22",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [
+        {
+          "san": "Bf4",
+          "uci": "d6f4",
+          "fen": "6r1/pp1k4/2p1p2q/8/3PQb1P/8/PPP2P2/4RR1K w - - 1 23",
+          "comment": "Good",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "Qxe6+",
+              "uci": "e4e6",
+              "fen": "6r1/pp1k4/2p1Q2q/8/3P1b1P/8/PPP2P2/4RR1K b - - 0 23",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "Qxe6",
+                  "uci": "h6e6",
+                  "fen": "6r1/pp1k4/2p1q3/8/3P1b1P/8/PPP2P2/4RR1K w - - 0 24",
+                  "comment": "",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Rxe6",
+                      "uci": "e1e6",
+                      "fen": "6r1/pp1k4/2p1R3/8/3P1b1P/8/PPP2P2/5R1K b - - 0 24",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [
+                        {
+                          "san": "Kxe6",
+                          "uci": "d7e6",
+                          "fen": "6r1/pp6/2p1k3/8/3P1b1P/8/PPP2P2/5R1K w - - 0 25",
+                          "comment": "",
+                          "arrows": [],
+                          "tags": [],
+                          "moves": [],
+                          "analysis": {
+                            "depth": 16,
+                            "score": -236,
+                            "bestMove": "f1e1",
+                            "pv": [
+                              "e6d5",
+                              "e1e7",
+                              "b7b5",
+                              "e7a7",
+                              "d5d4",
+                              "a7a3",
+                              "f4c1",
+                              "a3b3",
+                              "d4e4",
+                              "h4h5",
+                              "g8h8"
+                            ],
+                            "timestamp": "2026-12-13T18:32:45.549Z"
+                          }
+                        }
+                      ],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 244,
+                        "bestMove": "d7e6",
+                        "pv": [
+                          "f1e1",
+                          "e6d5",
+                          "e1e7",
+                          "b7b5",
+                          "e7a7",
+                          "f4c1",
+                          "a7d7",
+                          "d5e6",
+                          "d7b7",
+                          "g8g4",
+                          "a2a4",
+                          "g4h4",
+                          "h1g2",
+                          "b5a4",
+                          "b7b4",
+                          "e6d5",
+                          "b4a4",
+                          "h4d4",
+                          "a4d4",
+                          "d5d4"
+                        ],
+                        "timestamp": "2026-12-13T18:32:43.338Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": -261,
+                    "bestMove": "e1e6",
+                    "pv": [
+                      "d7e6",
+                      "f1e1",
+                      "e6d5",
+                      "e1e7",
+                      "b7b5",
+                      "e7a7",
+                      "d5d4",
+                      "a7a3",
+                      "f4c1",
+                      "a3c3",
+                      "g8h8",
+                      "h1g2",
+                      "c1b2",
+                      "c3c6",
+                      "h8h4",
+                      "c6c8",
+                      "h4f4",
+                      "g2f1",
+                      "f4f5"
+                    ],
+                    "timestamp": "2026-12-13T18:32:40.580Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 16,
+                "score": 246,
+                "bestMove": "h6e6",
+                "pv": [
+                  "e1e6",
+                  "d7e6",
+                  "f1e1",
+                  "e6f6",
+                  "a2a3",
+                  "a7a5",
+                  "a3a4",
+                  "g8g4",
+                  "c2c3",
+                  "f4d6",
+                  "h4h5",
+                  "g4g5",
+                  "e1e8",
+                  "c6c5",
+                  "d4c5",
+                  "g5h5",
+                  "h1g2",
+                  "d6c5"
+                ],
+                "timestamp": "2026-12-13T18:32:38.235Z"
+              }
+            }
+          ],
+          "analysis": {
+            "depth": 16,
+            "score": -248,
+            "bestMove": "e4e6",
+            "pv": [
+              "h6e6",
+              "e1e6",
+              "d7e6",
+              "f1e1",
+              "e6d6",
+              "e1e4",
+              "f4c1",
+              "b2b3",
+              "d6d5",
+              "f2f3",
+              "b7b5",
+              "h1h2",
+              "c1b2",
+              "h2h3",
+              "b2c3"
+            ],
+            "timestamp": "2026-12-13T18:32:35.585Z"
+          }
+        },
+        {
+          "san": "Be7",
+          "uci": "d6e7",
+          "fen": "6r1/pp1kb3/2p1p2q/8/3PQ2P/8/PPP2P2/4RR1K w - - 1 23",
+          "comment": "Mistake",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "Rg1",
+              "uci": "f1g1",
+              "fen": "6r1/pp1kb3/2p1p2q/8/3PQ2P/8/PPP2P2/4R1RK b - - 2 23",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "Rxg1+",
+                  "uci": "g8g1",
+                  "fen": "8/pp1kb3/2p1p2q/8/3PQ2P/8/PPP2P2/4R1rK w - - 0 24",
+                  "comment": "",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Rxg1",
+                      "uci": "e1g1",
+                      "fen": "8/pp1kb3/2p1p2q/8/3PQ2P/8/PPP2P2/6RK b - - 0 24",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [],
+                      "analysis": {
+                        "depth": 16,
+                        "score": -486,
+                        "bestMove": "b7b5",
+                        "pv": [
+                          "g1g4",
+                          "e7f6",
+                          "e4f4",
+                          "h6h5",
+                          "c2c3",
+                          "d7e7",
+                          "f4e4",
+                          "h5d5",
+                          "e4d5"
+                        ],
+                        "timestamp": "2026-12-13T18:33:05.906Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": 439,
+                    "bestMove": "e1g1",
+                    "pv": [
+                      "h6h4",
+                      "e4h4",
+                      "e7h4",
+                      "h1g2",
+                      "a7a5",
+                      "b2b3",
+                      "h4f6",
+                      "g1d1",
+                      "b7b5",
+                      "g2f1",
+                      "a5a4",
+                      "b3a4",
+                      "b5a4"
+                    ],
+                    "timestamp": "2026-12-13T18:33:01.496Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 16,
+                "score": -402,
+                "bestMove": "g8f8",
+                "pv": [
+                  "g1g6",
+                  "h6h4",
+                  "e4h4",
+                  "e7h4",
+                  "e1e4",
+                  "h4f2",
+                  "e4e6",
+                  "a7a5",
+                  "e6e4",
+                  "c6c5",
+                  "d4d5",
+                  "a5a4",
+                  "a2a3",
+                  "d7c8"
+                ],
+                "timestamp": "2026-12-13T18:32:59.014Z"
+              }
+            }
+          ],
+          "analysis": {
+            "depth": 16,
+            "score": 422,
+            "bestMove": "f1g1",
+            "pv": [
+              "g8f8",
+              "g1g6",
+              "h6h4",
+              "e4h4",
+              "e7h4",
+              "g6h6",
+              "h4f2",
+              "e1e6",
+              "a7a5",
+              "c2c3",
+              "a5a4",
+              "e6e2",
+              "c6c5",
+              "h1g2",
+              "a4a3",
+              "b2a3",
+              "c5d4",
+              "e2f2"
+            ],
+            "timestamp": "2026-12-13T18:32:54.785Z"
+          }
+        }
+      ],
+      "name": "Bishop Interference",
+      "analysis": {
+        "depth": 16,
+        "score": 271,
+        "bestMove": "d6f4",
+        "pv": [
+          "e4e6",
+          "h6e6",
+          "e1e6",
+          "d7e6",
+          "f1e1",
+          "e6d6",
+          "e1e4",
+          "f4c1",
+          "b2b3",
+          "d6d5",
+          "f2f3",
+          "g8g3",
+          "c2c4",
+          "d5d6",
+          "e4g4",
+          "g3f3",
+          "g4g7",
+          "c1e3",
+          "c4c5",
+          "d6e6",
+          "g7b7",
+          "a7a5",
+          "h1g2"
+        ],
+        "timestamp": "2026-12-13T18:32:17.078Z"
+      }
+    },
+    {
+      "san": "",
+      "uci": "",
+      "fen": "7b/8/6NP/4p3/4k3/8/1K6/8 w - - 4 66",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [
+        {
+          "san": "Nxh8",
+          "uci": "g6h8",
+          "fen": "7N/8/7P/4p3/4k3/8/1K6/8 b - - 0 66",
+          "comment": "",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "Kf5",
+              "uci": "e4f5",
+              "fen": "7N/8/7P/4pk2/8/8/1K6/8 w - - 1 67",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "h7",
+                  "uci": "h6h7",
+                  "fen": "7N/7P/8/4pk2/8/8/1K6/8 b - - 0 67",
+                  "comment": "Dobar",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Kf6",
+                      "uci": "f5f6",
+                      "fen": "7N/7P/5k2/4p3/8/8/1K6/8 w - - 1 68",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 491,
+                        "bestMove": "h8f7",
+                        "pv": [
+                          "f6f7",
+                          "h7h8q",
+                          "f7g6",
+                          "h8e5",
+                          "g6h6",
+                          "e5g3",
+                          "h6h5",
+                          "b2a3",
+                          "h5h6",
+                          "g3g4",
+                          "h6h7",
+                          "g4g5",
+                          "h7h8",
+                          "g5g3",
+                          "h8h7",
+                          "g3g4",
+                          "h7h8",
+                          "a3b3",
+                          "h8h7"
+                        ],
+                        "timestamp": "2026-12-13T18:38:45.940Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": -499,
+                    "bestMove": "f5e6",
+                    "pv": [
+                      "h8g6",
+                      "e6f7",
+                      "h7h8q",
+                      "f7g6",
+                      "h8e5",
+                      "g6f7",
+                      "b2a3",
+                      "f7g6",
+                      "a3a4",
+                      "g6h6",
+                      "e5f5",
+                      "h6g7",
+                      "a4b3",
+                      "g7h6",
+                      "b3c4",
+                      "h6g7",
+                      "f5g5",
+                      "g7f7",
+                      "c4d5",
+                      "f7f8"
+                    ],
+                    "timestamp": "2026-12-13T18:38:11.353Z"
+                  }
+                },
+                {
+                  "san": "Nf7",
+                  "uci": "h8f7",
+                  "fen": "8/5N2/7P/4pk2/8/8/1K6/8 b - - 2 67",
+                  "comment": "Greska",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Kg6",
+                      "uci": "f5g6",
+                      "fen": "8/5N2/6kP/4p3/8/8/1K6/8 w - - 3 68",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 2,
+                        "bestMove": "b2c3",
+                        "pv": [
+                          "g6f7",
+                          "h6h7",
+                          "f7g7",
+                          "c3c4",
+                          "g7h7",
+                          "c4d5",
+                          "h7g6",
+                          "d5e5",
+                          "g6g5",
+                          "e5e4",
+                          "g5g4",
+                          "e4d3",
+                          "g4f5",
+                          "d3e2",
+                          "f5g5",
+                          "e2d2",
+                          "g5h6"
+                        ],
+                        "timestamp": "2026-12-13T18:38:33.758Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": 16,
+                    "bestMove": "f5g6",
+                    "pv": [
+                      "b2c3",
+                      "g6f7",
+                      "c3d3",
+                      "f7g6",
+                      "d3e3",
+                      "g6h6",
+                      "e3e4",
+                      "h6h5",
+                      "e4e5",
+                      "h5g4",
+                      "e5e6"
+                    ],
+                    "timestamp": "2026-12-13T18:38:20.765Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 16,
+                "score": 529,
+                "bestMove": "h6h7",
+                "pv": [
+                  "f5f6",
+                  "h8f7",
+                  "f6f7",
+                  "h7h8q",
+                  "f7e6",
+                  "h8h3",
+                  "e6d5",
+                  "h3e3",
+                  "e5e4",
+                  "e3e1",
+                  "d5d4",
+                  "e1c3",
+                  "d4d5"
+                ],
+                "timestamp": "2026-12-13T18:38:05.854Z"
+              }
+            }
+          ],
+          "analysis": {
+            "depth": 16,
+            "score": -539,
+            "bestMove": "e4f5",
+            "pv": [
+              "h6h7",
+              "f5f6",
+              "h8g6",
+              "f6g6",
+              "h7h8q",
+              "g6f5",
+              "h8g8",
+              "f5f4",
+              "g8d5",
+              "f4f5",
+              "b2c2",
+              "f5g5",
+              "d5e5",
+              "g5h4"
+            ],
+            "timestamp": "2026-12-13T18:38:03.977Z"
+          }
+        }
+      ],
+      "name": "Jumpy Knight",
+      "analysis": {
+        "depth": 16,
+        "score": 514,
+        "bestMove": "g6h8",
+        "pv": [
+          "e4f5",
+          "h6h7",
+          "f5f6",
+          "h8f7",
+          "f6f7",
+          "h7h8q",
+          "f7g6",
+          "h8e5",
+          "g6h6",
+          "e5a5",
+          "h6g6",
+          "b2b3",
+          "g6f6",
+          "a5h5",
+          "f6e7"
+        ],
+        "timestamp": "2026-12-13T18:38:00.001Z"
+      }
+    },
+    {
+      "san": "",
+      "uci": "",
+      "fen": "8/4k3/1P3p1p/P3b3/2K2p2/8/7P/8 w - - 1 50",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [
+        {
+          "san": "a6",
+          "uci": "a5a6",
+          "fen": "8/4k3/PP3p1p/4b3/2K2p2/8/7P/8 b - - 0 50",
+          "comment": "Good",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "f3",
+              "uci": "f4f3",
+              "fen": "8/4k3/PP3p1p/4b3/2K5/5p2/7P/8 w - - 0 51",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "Kd3",
+                  "uci": "c4d3",
+                  "fen": "8/4k3/PP3p1p/4b3/8/3K1p2/7P/8 b - - 1 51",
+                  "comment": "",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Bd4",
+                      "uci": "e5d4",
+                      "fen": "8/4k3/PP3p1p/8/3b4/3K1p2/7P/8 w - - 2 52",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [
+                        {
+                          "san": "a7",
+                          "uci": "a6a7",
+                          "fen": "8/P3k3/1P3p1p/8/3b4/3K1p2/7P/8 b - - 0 52",
+                          "comment": "Good",
+                          "arrows": [],
+                          "tags": [],
+                          "moves": [],
+                          "analysis": {
+                            "depth": 16,
+                            "score": -541,
+                            "bestMove": "f3f2",
+                            "pv": [
+                              "d3e2",
+                              "d4b6",
+                              "a7a8q",
+                              "b6d4",
+                              "a8e4",
+                              "d4e5",
+                              "e4h7",
+                              "e7e6",
+                              "h7h6",
+                              "e6e7",
+                              "h6e3",
+                              "e7f7",
+                              "e3f2",
+                              "e5h2"
+                            ],
+                            "timestamp": "2026-12-13T18:48:26.927Z"
+                          }
+                        },
+                        {
+                          "san": "b7",
+                          "uci": "b6b7",
+                          "fen": "8/1P2k3/P4p1p/8/3b4/3K1p2/7P/8 b - - 0 52",
+                          "comment": "Bad",
+                          "arrows": [],
+                          "tags": [],
+                          "moves": [
+                            {
+                              "san": "Ba7",
+                              "uci": "d4a7",
+                              "fen": "8/bP2k3/P4p1p/8/8/3K1p2/7P/8 w - - 1 53",
+                              "comment": "",
+                              "arrows": [],
+                              "tags": [],
+                              "moves": [],
+                              "analysis": {
+                                "depth": 16,
+                                "score": -656,
+                                "bestMove": "d3d2",
+                                "pv": [
+                                  "e7e6",
+                                  "b7b8q",
+                                  "a7b8",
+                                  "d2e3",
+                                  "b8a7",
+                                  "e3f3",
+                                  "f6f5",
+                                  "f3g3",
+                                  "e6e5",
+                                  "g3f3",
+                                  "f5f4",
+                                  "f3g4",
+                                  "e5e4",
+                                  "g4h5",
+                                  "f4f3",
+                                  "h5g6"
+                                ],
+                                "timestamp": "2026-12-13T18:48:47.061Z"
+                              }
+                            }
+                          ],
+                          "analysis": {
+                            "depth": 16,
+                            "score": 510,
+                            "bestMove": "d4a7",
+                            "pv": [
+                              "d3d2",
+                              "e7e6",
+                              "d2e1",
+                              "e6f5",
+                              "e1f1",
+                              "f5e4",
+                              "h2h3",
+                              "e4f4",
+                              "h3h4"
+                            ],
+                            "timestamp": "2026-12-13T18:48:38.262Z"
+                          }
+                        }
+                      ],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 449,
+                        "bestMove": "a6a7",
+                        "pv": [
+                          "f3f2",
+                          "d3e2",
+                          "d4b6",
+                          "a7a8q",
+                          "b6d4",
+                          "a8a4",
+                          "d4e5",
+                          "a4a7",
+                          "e7f8",
+                          "a7f2",
+                          "f8g7",
+                          "f2h4"
+                        ],
+                        "timestamp": "2026-12-13T18:48:24.553Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": -554,
+                    "bestMove": "e5h2",
+                    "pv": [
+                      "a6a7",
+                      "h2g1",
+                      "a7a8q",
+                      "f3f2",
+                      "a8b7",
+                      "e7f8",
+                      "d3e2",
+                      "f2f1r",
+                      "b7c8",
+                      "f8g7"
+                    ],
+                    "timestamp": "2026-12-13T18:48:23.473Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 16,
+                "score": 467,
+                "bestMove": "c4d3",
+                "pv": [
+                  "f3f2",
+                  "d3e2",
+                  "e5d4",
+                  "a6a7",
+                  "d4b6",
+                  "a7a8q",
+                  "b6c5",
+                  "e2f1",
+                  "c5d6",
+                  "a8a7",
+                  "e7f8",
+                  "a7f2",
+                  "f8e7",
+                  "f2g2",
+                  "d6e5",
+                  "g2d2",
+                  "e7e8",
+                  "d2h6"
+                ],
+                "timestamp": "2026-12-13T18:48:20.603Z"
+              }
+            }
+          ],
+          "analysis": {
+            "depth": 16,
+            "score": -567,
+            "bestMove": "f4f3",
+            "pv": [
+              "c4d3",
+              "e5d4",
+              "a6a7",
+              "f3f2",
+              "d3e2",
+              "d4b6",
+              "a7a8q",
+              "b6c5",
+              "a8d5",
+              "c5d6",
+              "d5h5",
+              "d6f4",
+              "e2f2",
+              "e7f8",
+              "h5g6"
+            ],
+            "timestamp": "2026-12-13T18:48:01.356Z"
+          }
+        }
+      ],
+      "name": "Pawns vs Bishop",
+      "analysis": {
+        "depth": 16,
+        "score": 431,
+        "bestMove": "a5a6",
+        "pv": [
+          "f4f3",
+          "c4d3",
+          "f3f2",
+          "d3e2",
+          "e5d4",
+          "a6a7",
+          "d4b6",
+          "a7a8q",
+          "e7d6",
+          "a8f3",
+          "b6d4",
+          "f3f4",
+          "d6c5"
+        ],
+        "timestamp": "2026-12-13T18:47:44.160Z"
+      }
+    },
+    {
+      "san": "",
+      "uci": "",
+      "fen": "8/2P4k/6p1/7p/6b1/1K1Q2P1/3p3P/3r4 b - - 0 43",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [
+        {
+          "san": "Rb1+",
+          "uci": "d1b1",
+          "fen": "8/2P4k/6p1/7p/6b1/1K1Q2P1/3p3P/1r6 w - - 1 44",
+          "comment": "",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "Qxb1",
+              "uci": "d3b1",
+              "fen": "8/2P4k/6p1/7p/6b1/1K4P1/3p3P/1Q6 b - - 0 44",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "d1=Q+",
+                  "uci": "d2d1q",
+                  "fen": "8/2P4k/6p1/7p/6b1/1K4P1/7P/1Q1q4 w - - 0 45",
+                  "comment": "",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "Qxd1",
+                      "uci": "b1d1",
+                      "fen": "8/2P4k/6p1/7p/6b1/1K4P1/7P/3Q4 b - - 0 45",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [
+                        {
+                          "san": "Bxd1+",
+                          "uci": "g4d1",
+                          "fen": "8/2P4k/6p1/7p/8/1K4P1/7P/3b4 w - - 0 46",
+                          "comment": "",
+                          "arrows": [],
+                          "tags": [],
+                          "moves": [
+                            {
+                              "san": "Kc4",
+                              "uci": "b3c4",
+                              "fen": "8/2P4k/6p1/7p/2K5/6P1/7P/3b4 b - - 1 46",
+                              "comment": "",
+                              "arrows": [],
+                              "tags": [],
+                              "moves": [
+                                {
+                                  "san": "Bg4",
+                                  "uci": "d1g4",
+                                  "fen": "8/2P4k/6p1/7p/2K3b1/6P1/7P/8 w - - 2 47",
+                                  "comment": "",
+                                  "arrows": [],
+                                  "tags": [],
+                                  "moves": [],
+                                  "analysis": {
+                                    "depth": 16,
+                                    "score": -333,
+                                    "bestMove": "c4c5",
+                                    "pv": [
+                                      "h7g7",
+                                      "c5d5",
+                                      "g7f6",
+                                      "d5e4",
+                                      "g6g5",
+                                      "e4d5"
+                                    ],
+                                    "timestamp": "2026-12-13T18:58:28.956Z"
+                                  }
+                                }
+                              ],
+                              "analysis": {
+                                "depth": 16,
+                                "score": 335,
+                                "bestMove": "d1g4",
+                                "pv": [
+                                  "c4c5",
+                                  "h7g7",
+                                  "c5d5",
+                                  "g7f6",
+                                  "d5d4",
+                                  "g4e6",
+                                  "d4d3",
+                                  "f6e5",
+                                  "d3e2",
+                                  "e6c8"
+                                ],
+                                "timestamp": "2026-12-13T18:58:24.785Z"
+                              }
+                            }
+                          ],
+                          "analysis": {
+                            "depth": 16,
+                            "score": -483,
+                            "bestMove": "b3c4",
+                            "pv": [
+                              "d1g4",
+                              "c4c5",
+                              "h7g7",
+                              "c5b4",
+                              "g7f7",
+                              "b4c4",
+                              "f7f6",
+                              "c4d5",
+                              "g6g5",
+                              "d5d6",
+                              "g4e6",
+                              "d6c5",
+                              "e6c8",
+                              "c5c6",
+                              "f6e5",
+                              "c6b6",
+                              "c8e6",
+                              "b6a5"
+                            ],
+                            "timestamp": "2026-12-13T18:58:22.905Z"
+                          }
+                        }
+                      ],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 314,
+                        "bestMove": "g4d1",
+                        "pv": [
+                          "b3c4",
+                          "d1g4",
+                          "c4b5",
+                          "h7g7",
+                          "b5b6",
+                          "g7f6",
+                          "b6b7",
+                          "f6g5",
+                          "b7c6",
+                          "g4e6",
+                          "c6b6",
+                          "e6f5",
+                          "b6c5"
+                        ],
+                        "timestamp": "2026-12-13T18:58:19.960Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": -359,
+                    "bestMove": "b1d1",
+                    "pv": [
+                      "g4d1",
+                      "b3c4",
+                      "d1g4",
+                      "c4c5",
+                      "h7g7",
+                      "c5d6",
+                      "g7f7",
+                      "d6e5",
+                      "g4c8",
+                      "e5d5",
+                      "f7f6",
+                      "d5d4",
+                      "c8e6",
+                      "d4c5"
+                    ],
+                    "timestamp": "2026-12-13T18:58:16.972Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 16,
+                "score": 344,
+                "bestMove": "d2d1q",
+                "pv": [
+                  "b1d1",
+                  "g4d1",
+                  "b3c4",
+                  "d1g4",
+                  "c4c5",
+                  "h7g7",
+                  "c5d6",
+                  "g7f6",
+                  "d6d5",
+                  "g4f5",
+                  "d5d4",
+                  "f5e6",
+                  "d4e4",
+                  "g6g5",
+                  "e4d4",
+                  "f6f5",
+                  "d4c5",
+                  "f5e5",
+                  "c5c6",
+                  "e6f5",
+                  "c6b7"
+                ],
+                "timestamp": "2026-12-13T18:58:14.505Z"
+              }
+            }
+          ],
+          "analysis": {
+            "depth": 16,
+            "score": -300,
+            "bestMove": "d3b1",
+            "pv": [
+              "d2d1q",
+              "b1d1",
+              "g4d1",
+              "b3c4",
+              "d1g4",
+              "c4c5",
+              "h7g7",
+              "c5b6",
+              "g7h6",
+              "b6c5",
+              "h6g5",
+              "c5d5",
+              "g5f6",
+              "d5d4",
+              "g4c8"
+            ],
+            "timestamp": "2026-12-13T18:58:10.612Z"
+          }
+        }
+      ],
+      "name": "It comes with check",
+      "analysis": {
+        "depth": 16,
+        "score": 429,
+        "bestMove": "d1b1",
+        "pv": [
+          "d3b1",
+          "d2d1q",
+          "b1d1",
+          "g4d1",
+          "b3c4",
+          "d1g4",
+          "c4d3",
+          "h7g7",
+          "d3e3",
+          "g7f6",
+          "e3f2",
+          "g4c8",
+          "f2f1"
+        ],
+        "timestamp": "2026-12-13T18:57:56.757Z"
+      }
+    },
+    {
+      "san": "",
+      "uci": "",
+      "fen": "8/8/p7/8/5bk1/4Bp2/P2K1P2/8 w - - 0 52",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [
+        {
+          "san": "Bxf4",
+          "uci": "e3f4",
+          "fen": "8/8/p7/8/5Bk1/5p2/P2K1P2/8 b - - 0 52",
+          "comment": "",
+          "arrows": [],
+          "tags": [],
+          "moves": [
+            {
+              "san": "Kxf4",
+              "uci": "g4f4",
+              "fen": "8/8/p7/8/5k2/5p2/P2K1P2/8 w - - 0 53",
+              "comment": "",
+              "arrows": [],
+              "tags": [],
+              "moves": [
+                {
+                  "san": "Kd3",
+                  "uci": "d2d3",
+                  "fen": "8/8/p7/8/5k2/3K1p2/P4P2/8 b - - 1 53",
+                  "comment": "Good",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [
+                    {
+                      "san": "a5",
+                      "uci": "a6a5",
+                      "fen": "8/8/8/p7/5k2/3K1p2/P4P2/8 w - - 0 54",
+                      "comment": "",
+                      "arrows": [],
+                      "tags": [],
+                      "moves": [
+                        {
+                          "san": "a4",
+                          "uci": "a2a4",
+                          "fen": "8/8/8/p7/P4k2/3K1p2/5P2/8 b - - 0 54",
+                          "comment": "Zucwang",
+                          "arrows": [],
+                          "tags": [],
+                          "moves": [],
+                          "analysis": {
+                            "depth": 16,
+                            "score": -534,
+                            "bestMove": "f4e5",
+                            "pv": [
+                              "d3e3",
+                              "e5d6",
+                              "e3f3",
+                              "d6c5",
+                              "f3e3",
+                              "c5d5",
+                              "e3d3",
+                              "d5c5",
+                              "f2f3",
+                              "c5d5",
+                              "f3f4",
+                              "d5e6",
+                              "d3c4",
+                              "e6f5",
+                              "c4b5",
+                              "f5g6",
+                              "b5a5",
+                              "g6f5",
+                              "a5b5",
+                              "f5g6"
+                            ],
+                            "timestamp": "2026-12-13T19:05:42.983Z"
+                          }
+                        }
+                      ],
+                      "analysis": {
+                        "depth": 16,
+                        "score": 498,
+                        "bestMove": "a2a4",
+                        "pv": [
+                          "f4e5",
+                          "d3e3",
+                          "e5d5",
+                          "e3f3",
+                          "d5d4",
+                          "f3f4",
+                          "d4c3",
+                          "f4e3",
+                          "c3b3",
+                          "f2f4",
+                          "b3a4",
+                          "f4f5",
+                          "a4b3",
+                          "f5f6",
+                          "a5a4",
+                          "f6f7",
+                          "a4a3",
+                          "f7f8q",
+                          "a3a2",
+                          "f8f6",
+                          "b3a4",
+                          "f6a1",
+                          "a4b5",
+                          "a1a2",
+                          "b5b4",
+                          "a2b2"
+                        ],
+                        "timestamp": "2026-12-13T19:05:40.913Z"
+                      }
+                    }
+                  ],
+                  "analysis": {
+                    "depth": 16,
+                    "score": -559,
+                    "bestMove": "f4f5",
+                    "pv": [
+                      "d3e3",
+                      "f5e5",
+                      "a2a4",
+                      "a6a5",
+                      "e3f3",
+                      "e5d4",
+                      "f3f4",
+                      "d4d5",
+                      "f4e3",
+                      "d5e5",
+                      "e3d3",
+                      "e5d5",
+                      "f2f4",
+                      "d5c6"
+                    ],
+                    "timestamp": "2026-12-13T19:05:11.811Z"
+                  }
+                },
+                {
+                  "san": "a4",
+                  "uci": "a2a4",
+                  "fen": "8/8/p7/8/P4k2/5p2/3K1P2/8 b - - 0 53",
+                  "comment": "Bad, wait for a5",
+                  "arrows": [],
+                  "tags": [],
+                  "moves": [],
+                  "analysis": {
+                    "depth": 16,
+                    "score": -22,
+                    "bestMove": "f4e4",
+                    "pv": [
+                      "d2c3",
+                      "e4d5",
+                      "c3d3",
+                      "d5c5",
+                      "d3e3",
+                      "c5b4",
+                      "e3f3",
+                      "b4a4",
+                      "f3g4",
+                      "a4b5",
+                      "f2f4",
+                      "a6a5",
+                      "f4f5",
+                      "a5a4",
+                      "g4h5"
+                    ],
+                    "timestamp": "2026-12-13T19:05:29.560Z"
+                  }
+                }
+              ],
+              "analysis": {
+                "depth": 16,
+                "score": 529,
+                "bestMove": "d2d3",
+                "pv": [
+                  "f4e5",
+                  "d3e3",
+                  "a6a5",
+                  "a2a4",
+                  "e5f6",
+                  "e3f3",
+                  "f6f5",
+                  "f3e3",
+                  "f5e5",
+                  "e3d3",
+                  "e5d5",
+                  "f2f4",
+                  "d5c5",
+                  "d3e4",
+                  "c5b4",
+                  "f4f5",
+                  "b4c5",
+                  "e4e5",
+                  "c5c6",
+                  "e5e6",
+                  "c6c5"
+                ],
+                "timestamp": "2026-12-13T19:05:08.400Z"
+              }
+            }
+          ],
+          "analysis": {
+            "depth": 16,
+            "score": -504,
+            "bestMove": "g4f4",
+            "pv": [
+              "d2d3",
+              "f4e5",
+              "d3e3",
+              "e5d6",
+              "e3f3",
+              "d6d5",
+              "f3e3",
+              "d5c5",
+              "e3e4",
+              "c5c6",
+              "a2a4",
+              "c6d6"
+            ],
+            "timestamp": "2026-12-13T19:05:06.365Z"
+          }
+        }
+      ],
+      "name": "Wait for zucwang",
+      "analysis": {
+        "depth": 16,
+        "score": 443,
+        "bestMove": "e3f4",
+        "pv": [
+          "g4f4",
+          "d2d3",
+          "f4e5",
+          "d3e3",
+          "e5d5",
+          "e3f3",
+          "d5e5",
+          "f3e3",
+          "e5d5",
+          "a2a4",
+          "d5e5",
+          "e3f3"
+        ],
+        "timestamp": "2026-12-13T19:04:54.071Z"
+      }
+    },
+    {
+      "san": "",
+      "uci": "",
+      "fen": "6r1/pp1k4/2pbp2q/8/3PQ2P/8/PPP2P2/4RR1K b - - 0 1",
+      "comment": "",
+      "arrows": [],
+      "tags": [],
+      "moves": [],
+      "name": "Position 7"
+    }
+  ]
+}

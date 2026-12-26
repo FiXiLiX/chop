@@ -99,35 +99,55 @@ export default function PositionEditor({ initialFen, hasMoves, onApply, onClose 
     const parts = initialFen.split(' ');
     return parts[1] === 'b' ? 'b' : 'w';
   });
+  const [fenInput, setFenInput] = useState<string>(initialFen);
 
-  let fen = '';
+  const boardFen = placementToFen(placement, turn);
+
+  const trimmedFen = fenInput.trim();
   let error: string | null = null;
   try {
-    fen = placementToFen(placement, turn);
-    new Chess(fen);
+    if (!trimmedFen) throw new Error('FEN is empty');
+    new Chess(trimmedFen);
   } catch (e) {
     error = e instanceof Error ? e.message : 'Invalid position';
   }
 
   function handleSquareClick(square: Square) {
+    const next = { ...placement };
     if (tool === 'erase') {
-      setPlacement((p) => {
-        const n = { ...p };
-        delete n[square];
-        return n;
-      });
+      delete next[square];
     } else {
-      setPlacement((p) => ({ ...p, [square]: tool }));
+      next[square] = tool;
     }
+    setPlacement(next);
+    setFenInput(placementToFen(next, turn));
   }
 
   function handleClear() {
     setPlacement({});
+    setFenInput(placementToFen({}, turn));
   }
 
   function handleStandard() {
     setPlacement(fenToPlacement(STANDARD_START_FEN));
     setTurn('w');
+    setFenInput(STANDARD_START_FEN);
+  }
+
+  function handleTurnChange(nextTurn: 'w' | 'b') {
+    setTurn(nextTurn);
+    setFenInput(placementToFen(placement, nextTurn));
+  }
+
+  function handleFenChange(value: string) {
+    setFenInput(value);
+    try {
+      const chess = new Chess(value.trim());
+      setPlacement(fenToPlacement(value.trim()));
+      setTurn(chess.turn());
+    } catch {
+      // Keep the board showing the last valid position while typing.
+    }
   }
 
   return (
@@ -143,7 +163,7 @@ export default function PositionEditor({ initialFen, hasMoves, onApply, onClose 
           <div className="flex-shrink-0">
             <Chessboard
               id={2}
-              position={fen}
+              position={boardFen}
               boardWidth={360}
               boardOrientation="white"
               arePiecesDraggable={false}
@@ -239,7 +259,7 @@ export default function PositionEditor({ initialFen, hasMoves, onApply, onClose 
                   <button
                     key={t}
                     type="button"
-                    onClick={() => setTurn(t)}
+                    onClick={() => handleTurnChange(t)}
                     className={`px-3 py-1 text-xs rounded transition-colors ${
                       turn === t ? 'bg-indigo-600 text-white' : 'bg-gray-700 hover:bg-gray-600 text-gray-100'
                     }`}
@@ -251,9 +271,18 @@ export default function PositionEditor({ initialFen, hasMoves, onApply, onClose 
             </div>
             <div className="flex flex-col">
               <p className="text-xs text-gray-400 mb-1">FEN</p>
-              <code className="block max-h-24 overflow-auto px-2 py-1.5 text-xs font-mono bg-gray-900 text-gray-100 rounded break-all border border-gray-700">
-                {fen}
-              </code>
+              <textarea
+                value={fenInput}
+                onChange={(e) => handleFenChange(e.target.value)}
+                onFocus={(e) => e.target.select()}
+                rows={2}
+                spellCheck={false}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                placeholder="Paste a FEN, e.g. rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+                className="block w-full resize-none px-2 py-1.5 text-xs font-mono bg-gray-900 text-gray-100 rounded break-all border border-gray-700 focus:outline-none focus:border-indigo-500"
+              />
               {error && <p className="mt-1 text-xs text-red-400">{error}</p>}
             </div>
           </div>
@@ -263,7 +292,7 @@ export default function PositionEditor({ initialFen, hasMoves, onApply, onClose 
             Cancel
           </button>
           <button
-            onClick={() => onApply(fen)}
+            onClick={() => onApply(trimmedFen)}
             disabled={error !== null}
             className="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 transition-colors font-medium disabled:opacity-40 disabled:hover:bg-indigo-600 disabled:cursor-not-allowed"
           >

@@ -1,0 +1,12 @@
+{
+  "id": "dca48033-746e-405a-b2a4-0b4c355654ea",
+  "name": "King's Indian Defense",
+  "moves": [
+    "d4",
+    "Nf6",
+    "c4",
+    "g6"
+  ],
+  "createdAt": "2026-11-30T19:46:10.764Z",
+  "updatedAt": "2026-11-30T19:46:10.764Z"
+}
